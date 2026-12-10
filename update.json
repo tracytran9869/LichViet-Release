@@ -1,7 +1,7 @@
 {
-  "version_code": 29,
-  "version_name": "3.0",
-  "title": "Lịch Việt v3.0 – Big Update",
-  "notes": "• Tự động nhận diện múi giờ theo máy (hỗ trợ giờ Đức, giờ VN...)\n• Thông báo cập nhật trực tiếp trong ứng dụng\n• Tối ưu hiển thị và trải nghiệm mượt mà hơn",
-  "download_url": "https://drive.google.com/drive/folders/1JmyxvJx3vOoCVU4uCLWvygwE4_B3thJr"
+  "version_code": 52,
+  "version_name": "3.2",
+  "title": "Lịch Việt v3.2 – Bản Cập Nhật Lễ Hội 2K & Tối Ưu Giao Diện",
+  "notes": "• Thay mới bộ ảnh nền 2K sắc nét cho Giáng Sinh, Tết Đinh Mùi 2027 & Tết Dương Lịch 2027\n• Chỉnh khoảng đệm đầu trang để khi mới mở app không bị che lẹm phần tranh\n• Fix xóa vạch ngang trên Widget & đồng bộ giao diện Tab Widget, Cài đặt thu gọn",
+  "download_url": "https://drive.google.com/file/d/YOUR_NEW_APK_FILE_ID/view?usp=sharing"
 }
