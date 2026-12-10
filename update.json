@@ -1,7 +1,16 @@
 {
-  "version_code": 52,
-  "version_name": "3.2",
-  "title": "Lịch Việt v3.2 – Bản Cập Nhật Lễ Hội 2K & Tối Ưu Giao Diện",
-  "notes": "• Thay mới bộ ảnh nền 2K sắc nét cho Giáng Sinh, Tết Đinh Mùi 2027 & Tết Dương Lịch 2027\n• Chỉnh khoảng đệm đầu trang để khi mới mở app không bị che lẹm phần tranh\n• Fix xóa vạch ngang trên Widget & đồng bộ giao diện Tab Widget, Cài đặt thu gọn",
-  "download_url": "https://drive.google.com/drive/folders/1JmyxvJx3vOoCVU4uCLWvygwE4_B3thJr"
+  "versionCode": 51,
+  "versionName": "3.3",
+  "downloadUrl": "https://github.com/tracytran9869/LichViet-Release",
+  "changelog": [
+    "Bộ theme lễ hội mới (12 mẫu): Giáng Sinh, Tết Đinh Mùi 2027 và Tết Dương Lịch 2027, mỗi nhóm 4 mẫu, đồng bộ giữa app và widget",
+    "Theme Tết Dương Lịch bộ 1 (Ánh Kim Đêm) và bộ 2 (Kem Champagne): thêm dòng chữ Chúc Mừng Năm Mới 2027 vàng kim ngay trên lịch",
+    "Tự động đổi theme theo ngày lễ: Noel (20–26/12), Năm Mới (27/12–03/01), Tết Đinh Mùi (20/01–15/02), có thể tắt trong Cài đặt",
+    "Chọn theme gọn hơn: chạm vào vùng ảnh phía trên lịch để mở bảng chọn theme theo nhóm",
+    "Cài đặt thu gọn: các mục được gom thành thẻ đóng sẵn, chạm vào tiêu đề để mở, nhìn gọn và dễ tìm hơn",
+    "Xưởng Thiệp Chúc Mừng Tết & Noel: 6 mẫu thiệp, lưu ảnh và gửi Zalo 1 chạm",
+    "Widget hỗ trợ nền kính, bo góc, cỡ chữ và màu chữ tùy chỉnh; vị trí thời tiết chọn được đến cấp Xã",
+    "Đếm ngược thông minh tới Noel, Tết Dương Lịch và Tết Đinh Mùi 2027",
+    "Cải thiện độ ổn định và hiển thị"
+  ]
 }
