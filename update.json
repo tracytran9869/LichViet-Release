@@ -1,16 +1,12 @@
 {
-  "versionCode": 51,
-  "versionName": "3.3",
+  "versionCode": 57,
+  "versionName": "3.4",
   "downloadUrl": "https://drive.google.com/drive/folders/1JmyxvJx3vOoCVU4uCLWvygwE4_B3thJr",
   "changelog": [
-    "Bộ theme lễ hội mới (12 mẫu): Giáng Sinh, Tết Đinh Mùi 2027 và Tết Dương Lịch 2027, mỗi nhóm 4 mẫu, đồng bộ giữa app và widget",
-    "Theme Tết Dương Lịch bộ 1 (Ánh Kim Đêm) và bộ 2 (Kem Champagne): thêm dòng chữ Chúc Mừng Năm Mới 2027 vàng kim ngay trên lịch",
-    "Tự động đổi theme theo ngày lễ: Noel (20–26/12), Năm Mới (27/12–03/01), Tết Đinh Mùi (20/01–15/02), có thể tắt trong Cài đặt",
-    "Chọn theme gọn hơn: chạm vào vùng ảnh phía trên lịch để mở bảng chọn theme theo nhóm",
-    "Cài đặt thu gọn: các mục được gom thành thẻ đóng sẵn, chạm vào tiêu đề để mở, nhìn gọn và dễ tìm hơn",
-    "Xưởng Thiệp Chúc Mừng Tết & Noel: 6 mẫu thiệp, lưu ảnh và gửi Zalo 1 chạm",
-    "Widget hỗ trợ nền kính, bo góc, cỡ chữ và màu chữ tùy chỉnh; vị trí thời tiết chọn được đến cấp Xã",
-    "Đếm ngược thông minh tới Noel, Tết Dương Lịch và Tết Đinh Mùi 2027",
-    "Cải thiện độ ổn định và hiển thị"
+    "Nâng cấp kho giao diện lễ hội lên 18 bộ mới sắc nét (6 bộ Giáng Sinh 2026, 6 bộ Tết Đinh Mùi 2027, 6 bộ Tết Dương Lịch 2027), giữ nguyên 6 mẫu Truyền thống.",
+    "Thiết kế lại 72 ảnh nền chuẩn tỷ lệ cho màn hình ứng dụng và toàn bộ 12 widget, không còn tình trạng mờ nhòe hay biến dạng khi kéo đổi kích thước.",
+    "Widget tự động nhận diện kích thước thực tế ngoài màn hình chính để vẽ lại nền và viền bo góc sắc nét theo đúng tỷ lệ.",
+    "Tối ưu giao diện màn hình chính tràn viền liền mạch: ảnh nền trên sắc nét không bị mờ, bảng lịch rõ chữ và vuốt cuộn đồng màu góc trên mượt mà.",
+    "Tinh chỉnh bảng màu tương phản chữ (nền sáng Sum Vầy & 17 bộ nền lễ hội rực rỡ) và tự động đồng bộ theme khi cài đè từ bản cũ không mất dữ liệu."
   ]
 }
