@@ -1,12 +1,11 @@
 {
-  "versionCode": 57,
-  "versionName": "3.4",
+  "versionCode": 63,
+  "versionName": "3.5",
   "downloadUrl": "https://drive.google.com/drive/folders/1JmyxvJx3vOoCVU4uCLWvygwE4_B3thJr",
   "changelog": [
-    "Nâng cấp kho giao diện lễ hội lên 18 bộ mới sắc nét (6 bộ Giáng Sinh 2026, 6 bộ Tết Đinh Mùi 2027, 6 bộ Tết Dương Lịch 2027), giữ nguyên 6 mẫu Truyền thống.",
-    "Thiết kế lại 72 ảnh nền chuẩn tỷ lệ cho màn hình ứng dụng và toàn bộ 12 widget, không còn tình trạng mờ nhòe hay biến dạng khi kéo đổi kích thước.",
-    "Widget tự động nhận diện kích thước thực tế ngoài màn hình chính để vẽ lại nền và viền bo góc sắc nét theo đúng tỷ lệ.",
-    "Tối ưu giao diện màn hình chính tràn viền liền mạch: ảnh nền trên sắc nét không bị mờ, bảng lịch rõ chữ và vuốt cuộn đồng màu góc trên mượt mà.",
-    "Tinh chỉnh bảng màu tương phản chữ (nền sáng Sum Vầy & 17 bộ nền lễ hội rực rỡ) và tự động đồng bộ theme khi cài đè từ bản cũ không mất dữ liệu."
+    "Tối ưu toàn diện hiệu năng 120Hz, khắc phục triệt để tình trạng lag, giật animation khi vuốt màn hình chính, mở tìm kiếm và chuyển đổi ứng dụng.",
+    "Tối ưu 12 mẫu widget chạy nền siêu nhẹ, gỡ bỏ các lớp đồ họa thừa giúp thao tác mượt mà hơn rõ rệt.",
+    "Cập nhật API định vị địa danh Xã/Phường chuẩn xác sau sáp nhập, loại bỏ lỗi hiển thị sai tên phường/xã.",
+    "Cập nhật kho 18 bộ giao diện lễ hội sắc nét cùng 6 mẫu Truyền thống, hiển thị thông tin phiên bản gọn đẹp."
   ]
 }
